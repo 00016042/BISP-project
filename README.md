@@ -165,7 +165,7 @@ Scan the QR code with Expo Go on your phone, or press `a` to open in an Android 
 
 - **Module:** 6BUIS007C — Business Information Systems Project
 - **Institution:** Westminster International University in Tashkent (WIUT)
-- **Supervisor:** Shirin Primkulova
+- **Supervisor:** Dilshod Ibragimov
 - **Student ID:** 00016042
 - **Academic Year:** 2025–2026
 
