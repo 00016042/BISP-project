@@ -14,6 +14,17 @@ api.interceptors.request.use(async (config) => {
   return config;
 });
 
+// Auto-logout on 401 (expired/invalid token)
+api.interceptors.response.use(
+  (response) => response,
+  async (error) => {
+    if (error.response?.status === 401) {
+      await AsyncStorage.multiRemove(['token', 'user']);
+    }
+    return Promise.reject(error);
+  }
+);
+
 // ── Auth ─────────────────────────────────────────────────────────────────────
 export const register = (name, email, password) =>
   api.post('/auth/register', { name, email, password });
